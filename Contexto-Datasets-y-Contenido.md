@@ -1,4 +1,5 @@
-Este script desarrollado en python 3, recorre las webs de herramientas de tutoria, produciendo una serie de conjuntos de datos relacionados, que **incorporan la información que necesita un tutor de la UOC para el seguimiento de sus alumnos tutorizados**, estos conjuntos de datos son:
+## Contexto
+Este script desarrollado en python 3, recorre _las webs de herramientas de tutoría_, produciendo una serie de conjuntos de datos relacionados, que **incorporan la información que necesita un tutor de la UOC para el seguimiento de sus alumnos tutorizados**, estos conjuntos de datos son:
 
 * Planes Tutorizados.
 * Ficha simple de Alumno.
@@ -6,15 +7,23 @@ Este script desarrollado en python 3, recorre las webs de herramientas de tutori
 * Asignaturas Cursadas en el semestre.
 * Fechas y calificaciones de PECs.
 
-El contenido por Dataset:
+_Las webs de herramientas de tutoría_: Presentan varias dificultades para web scraping directo:
+1. Protegidas por usuario y contraseña.
+2. Necesidad de un token de sesión válido.
+3. Código HTML generado por JS en el momento.
 
-## Planes Tutorizados:
+Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas dificultades.
+
+
+## Contenido por Dataset:
+
+###  Planes Tutorizados:
 > > Dataset: [PLANES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PLANES.csv).
 > >
 > > **Campos:**
 > > * PLAN : único campo, contiene los código de los planes tutorizados.
 
-## Ficha simple de Alumno.
+### Ficha simple de Alumno.
 > > Dataset anonimizado: [ALUMNOS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ALUMNOS-anonimizado-.csv).
 > >
 > > **Campos:**
@@ -27,7 +36,7 @@ El contenido por Dataset:
 > > * Ingreso: Semestre de Ingreso en el Plan.
 > > * Nuevo: Flag con valor 1 si es nueva incorporación en el semestre.
 
-## Última Conexión al Campus.
+### Última Conexión al Campus.
 > > Dataset: [CONEXIONES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/CONEXIONES.csv).
 > >
 > > **Campos:**
@@ -35,7 +44,7 @@ El contenido por Dataset:
 > > * Ultima_Conex: Momento (Fecha y hora) de la última conexión al Campus Virtual.
 > > * Ultima_Accion: Momento (Fecha y hora) de la última acción/desconexión al Campus Virtual.
 
-## Asignaturas Cursadas en el semestre.
+### Asignaturas Cursadas en el semestre.
 > > Dataset anonimizado: [ASIGNATURAS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ASIGNATURAS-anonimizado-.csv).
 > >
 > > **Campos:**
@@ -47,7 +56,7 @@ El contenido por Dataset:
 > > * Aula: Número de aula de la Asignatura.
 > > * Asign_Prof: Profesorado del aula (anonimizado debido al carácter público del dataset ejemplo).
 
-## Fechas y calificaciones de PECs.
+### Fechas y calificaciones de PECs.
 > > Dataset: [PECS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PECS.csv).
 > >
 > > **Campos:**
