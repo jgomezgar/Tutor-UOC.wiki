@@ -6,7 +6,6 @@
 
 > * **[Contexto](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Tutor-UOC)**.
 > * **[Datasets y Contenido](https://github.com/jgomezgar/Tutor-UOC/wiki/Datasets-y-Contenido-Tutor-UOC)**.
-> * **[Inspiración y Agradecimientos]**.
-> * **[Licencia]**.
+> * **[Inspiración, Agradecimientos y Licencia]**.
 > * **[Código](https://github.com/jgomezgar/Tutor-UOC/blob/master/Tutorias.py)**.
 
