@@ -33,7 +33,7 @@ El contenido por Dataset:
 > > **Campos:**
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
 > > * Ultima_Conex: Momento (Fecha y hora) de la última conexión al Campus Virtual.
-> > * Ultima_Accion: Momento (Fecha y hora) de la última desconexión al Campus Virtual.
+> > * Ultima_Accion: Momento (Fecha y hora) de la última acción/desconexión al Campus Virtual.
 
 ## Asignaturas Cursadas en el semestre.
 > > Dataset anonimizado: [ASIGNATURAS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ASIGNATURAS-anonimizado-.csv).
