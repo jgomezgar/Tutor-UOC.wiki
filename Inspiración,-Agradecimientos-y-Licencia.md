@@ -18,7 +18,7 @@ Todos estos datos son proveídos por la UOC, pero sobre todo, organizados por me
 * Seguimiento académico del estudiante.
 * Seguimiento de la actividad del estudiante.
 
-Sin estas herramientas sería muy difícil el seguimiento de los alumnos.
+Sin estas herramientas sería imposible el correcto seguimiento del alumno.
 
 
 
