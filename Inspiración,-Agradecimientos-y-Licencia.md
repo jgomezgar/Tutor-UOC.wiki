@@ -1,0 +1,12 @@
+Llevo varios años trabajando como tutor en la UOC, específicamente, como tutor del máster de Inteligencia de Negocio y Big Data, y unos de las cosas que más me llamó la atención fué que no existiese un sistema BI, que facilitase el análisis de la actividad de los alumnos. Concretamente, los dos indicadores de abandono, son:
+* Largos periodos sin conectarse al campus.
+* Retrasos en las PECs.
+* Suspensos en las PECs.
+
+Sin embargo, detectar alumnos con estas características, es muy complicado. Tampoco facilita que normalmente no revisan el correo electrónico de la UOC, por lo que utilizar el correo alternativo del alumno, para estos casos, marca la diferencia.
+Personalmente, cada semestre, suelo tener más de 100 alumnos, y estos suelen cursar 4 asignaturas, Por lo que para recabar esta información es necesario realizar más de 500 consultas en la web de la UOC.
+
+
+
+
+
