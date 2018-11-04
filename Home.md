@@ -1,6 +1,6 @@
 ![Tutor-UOC logo](https://github.com/jgomezgar/Tutor-UOC/blob/master/Tutor%20UOC.jpg?raw=true)
 # Tutor-UOC
-## Extrae información útil para un tutor UOC acerca de sus alumnos:
+## Información útil para el trabajo del tutor UOC acerca de sus alumnos:
 
 ### Índice:
 
