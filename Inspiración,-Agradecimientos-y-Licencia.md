@@ -1,3 +1,4 @@
+## Inspiración.
 Llevo varios años trabajando como tutor en la UOC, específicamente, como tutor del máster de Inteligencia de Negocio y Big Data, y unos de las cosas que más me llamó la atención fué que no existiese un sistema BI, que facilitase el análisis de la actividad de los alumnos. Concretamente, los dos indicadores de abandono, son:
 * Largos periodos sin conectarse al campus.
 * Retrasos en las PECs.
@@ -11,8 +12,12 @@ Por tanto son básicos los siguientes datos:
 * Última conexión al Campus.
 * PECs
 
-
-
+## Agradecimientos.
+Todos estos datos son proveídos por la UOC, sobre todo por las herramientas de tutoria, que no dejan de ser una serie de webs con enlaces a:
+* Fichas de los alumnos.
+* Seguimiento académico de los estudiantes.
+* Seguimiento de la actividad de los estudiantes.
+Sin estas herramientas sería muy difícil el seguimiento de los alumnos.
 
 
 
