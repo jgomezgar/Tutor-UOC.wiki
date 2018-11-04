@@ -7,25 +7,51 @@ El contenido por Dataset:
 > > * PLAN : único campo contiene los código de los planes tutorizados.
 
 ## Ficha simple de Alumno.
-> > Dataset: [PLANES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PLANES.csv).
+> > Dataset anonimizado: [ALUMNOS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ALUMNOS-anonimizado-.csv).
 > >
 > > **Campos:**
-> > * PLAN : único campo contiene los código de los planes tutorizados.
+> > * Ficha_code: Código del Alumno, identificador principal del alumno.
+> > * Semestre: Semestre cursado.
+> > * Plan_code: Código del plan cursado en el Semestre.
+> > * Alt_email: email alternativo (anonimizado debido al carácter público del dataset ejemplo).
+> > * email: email facilitado por la UOC (anonimizado debido al carácter público del dataset ejemplo).
+> > * Ap_Nom: Apellidos y Nombre (anonimizado debido al carácter público del dataset ejemplo).
+> > * Ingreso: Semestre de Ingreso en el Plan.
+> > * Nuevo: Flag con valor 1 si es nueva incorporación en el semestre.
 
 ## Última Conexión al Campus.
-> > Dataset: [PLANES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PLANES.csv).
+> > Dataset: [CONEXIONES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/CONEXIONES.csv).
 > >
 > > **Campos:**
-> > * PLAN : único campo contiene los código de los planes tutorizados.
+> > * Ficha_code: Código del Alumno, identificador principal del alumno.
+> > * Ultima_Conex: Momento (Fecha y hora) de la última conexión al Campus Virtual.
+> > * Ultima_Accion: Momento (Fecha y hora) de la última desconexión al Campus Virtual.
 
 ## Asignaturas Cursadas en el semestre.
-> > Dataset: [PLANES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PLANES.csv).
+> > Dataset anonimizado: [ASIGNATURAS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ASIGNATURAS-anonimizado-.csv).
 > >
 > > **Campos:**
-> > * PLAN : único campo contiene los código de los planes tutorizados.
+> > * Ficha_code: Código del Alumno, identificador principal del alumno.
+> > * User_Id: Identificador alternativo del alumno.
+> > * Semestre: Semestre cursado.
+> > * Asign_Nom: Nombre de la Asignatura.
+> > * Asig_Code: Código de la Asignatura.
+> > * Aula: Número de aula de la Asignatura.
+> > * Asign_Prof: Profesorado del aula (anonimizado debido al carácter público del dataset ejemplo).
 
 ## Fechas y calificaciones de PECs.
-> > Dataset: [PLANES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PLANES.csv).
+> > Dataset: [PECS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PECS.csv).
 > >
 > > **Campos:**
-> > * PLAN : único campo contiene los código de los planes tutorizados.
+> > * Ficha_code: Código del Alumno, identificador principal del alumno.
+> > * User_Id: Identificador alternativo del alumno.
+> > * Semestre: Semestre cursado.
+> > * Asign_Nom: Nombre de la Asignatura.
+> > * Asig_Code: Código de la Asignatura.
+> > * Aula: Número de aula de la Asignatura.
+> > * PEC: Nombre de la Prueba de Evaluación Continua
+> > * PEC_Fecha: Fecha tope de entrega de PEC
+> > * PEC_Entrega: Fecha real de entrega de PEC
+> > * PEC_Nota: Calificación de PEC
+> > * PEC_Publicacion: Fecha de publicación de calificaciones de la PEC
+
