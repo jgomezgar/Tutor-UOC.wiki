@@ -46,12 +46,11 @@ El contenido por Dataset:
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
 > > * User_Id: Identificador alternativo del alumno.
 > > * Semestre: Semestre cursado.
-> > * Asign_Nom: Nombre de la Asignatura.
 > > * Asig_Code: Código de la Asignatura.
 > > * Aula: Número de aula de la Asignatura.
-> > * PEC: Nombre de la Prueba de Evaluación Continua
-> > * PEC_Fecha: Fecha tope de entrega de PEC
-> > * PEC_Entrega: Fecha real de entrega de PEC
-> > * PEC_Nota: Calificación de PEC
-> > * PEC_Publicacion: Fecha de publicación de calificaciones de la PEC
+> > * PEC: Nombre de la Prueba de Evaluación Continua.
+> > * PEC_Fecha: Fecha tope de entrega de PEC.
+> > * PEC_Entrega: Fecha real de entrega de PEC.
+> > * PEC_Nota: Calificación de PEC.
+> > * PEC_Publicacion: Fecha de publicación de calificaciones de la PEC.
 
