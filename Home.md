@@ -4,8 +4,7 @@
 
 ### Índice:
 
-> * **[Contexto](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto)**.
-> * **[Datasets y Contenido](https://github.com/jgomezgar/Tutor-UOC/wiki/Datasets-y-Contenido)**.
+> * **[Contexto, Datasets y Contenido](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Datasets-y-Contenido)**.
 > * **[Inspiración, Agradecimientos y Licencia]**.
 > * **[Código](https://github.com/jgomezgar/Tutor-UOC/blob/master/Tutorias.py)**.
 
