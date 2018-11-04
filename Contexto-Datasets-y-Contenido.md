@@ -36,7 +36,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > * Ap_Nom: Apellidos y Nombre (anonimizado debido al carácter público del dataset ejemplo).
 > > * Ingreso: Semestre de Ingreso en el Plan.
 > > * Nuevo: Flag con valor 1 si es nueva incorporación en el semestre.
-
+### -
 ### Última Conexión al Campus.
 > > Dataset: [CONEXIONES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/CONEXIONES.csv).
 > >
