@@ -3,8 +3,14 @@ Llevo varios años trabajando como tutor en la UOC, específicamente, como tutor
 * Retrasos en las PECs.
 * Suspensos en las PECs.
 
-Sin embargo, detectar alumnos con estas características, es muy complicado. Tampoco facilita que normalmente no revisan el correo electrónico de la UOC, por lo que utilizar el correo alternativo del alumno, para estos casos, marca la diferencia.
-Personalmente, cada semestre, suelo tener más de 100 alumnos, y estos suelen cursar 4 asignaturas, Por lo que para recabar esta información es necesario realizar más de 500 consultas en la web de la UOC.
+Sin embargo, detectar alumnos con estas características, es muy complicado. Por ejemplo, personalmente, cada semestre, suelo tener más de 100 alumnos, y estos suelen cursar 4 asignaturas, Por lo que para recabar esta información es necesario realizar más de 500 consultas en la web de la UOC.
+Por otro lado, este tipo de alumnos, no suelen revisan el correo electrónico de la UOC, por lo que utilizar el correo alternativo del alumno, puede marcar la diferencia a la hora de ayudar a un alumno.
+
+Por tanto son básicos los siguientes datos:
+* Email externo
+* Última conexión al Campus.
+* PECs
+
 
 
 
