@@ -3,7 +3,7 @@ Este script desarrollado en python 3, recorre _las webs de herramientas de tutor
 
 * [Planes Tutorizados](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Datasets-y-Contenido#planes-tutorizados).
 * [Ficha simple de Alumno](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Datasets-y-Contenido#Ficha-simple-de-Alumno).
-* [Última Conexión al Campus](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Datasets-y-Contenido#%C3%9Altima-conexi%C3%B3n-al-campus).
+* [Última Conexión al Campus](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Datasets-y-Contenido#-).
 * [Asignaturas Cursadas en el semestre](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Datasets-y-Contenido#Asignaturas-Cursadas-en-el-semestre).
 * [Fechas y calificaciones de PECs](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Datasets-y-Contenido#Fechas-y-calificaciones-de-PECs).
 
