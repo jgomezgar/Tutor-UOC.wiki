@@ -10,7 +10,7 @@ Este script desarrollado en python 3, recorre _las webs de herramientas de tutor
 _Las webs de herramientas de tutoría_: Presentan varias dificultades para web scraping directo:
 1. Protegidas por usuario y contraseña.
 2. Necesidad de un token de sesión válido.
-3. Código HTML generado por JS en el momento.
+3. Código HTML generado por JS durante la ejecución de la web.
 4. Acceso solo mediante perfil de tutor.
 
 Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas dificultades.
