@@ -1,3 +1,11 @@
+Este script desarrollado en python 3, recorre las webs de herramientas de tutoria, produciendo una serie de conjuntos de datos relacionados, que **incorporan la información que necesita un tutor de la UOC para el seguimiento de sus alumnos tutorizados**, estos conjuntos de datos son:
+
+* Planes Tutorizados.
+* Ficha simple de Alumno.
+* Última Conexión al Campus.
+* Asignaturas Cursadas en el semestre.
+* Fechas y calificaciones de PECs.
+
 El contenido por Dataset:
 
 ## Planes Tutorizados:
