@@ -4,7 +4,7 @@ El contenido por Dataset:
 > > Dataset: [PLANES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PLANES.csv).
 > >
 > > **Campos:**
-> > * PLAN : único campo contiene los código de los planes tutorizados.
+> > * PLAN : único campo, contiene los código de los planes tutorizados.
 
 ## Ficha simple de Alumno.
 > > Dataset anonimizado: [ALUMNOS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ALUMNOS-anonimizado-.csv).
