@@ -1,5 +1,5 @@
 ## Contexto
-Este script desarrollado en python 3, recorre _las webs de herramientas de tutoría_, produciendo una serie de conjuntos de datos relacionados, que **incorporan la información que necesita un tutor de la UOC para el seguimiento de sus alumnos tutorizados**, estos conjuntos de datos son:
+Este script desarrollado en python 3 (leer [README](https://github.com/jgomezgar/Tutor-UOC#tutor-uoc)), recorre _las webs de herramientas de tutoría_, produciendo una serie de conjuntos de datos relacionados, que **incorporan la información que necesita un tutor de la UOC para el seguimiento de sus alumnos tutorizados**, estos conjuntos de datos son:
 
 * [Planes Tutorizados](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Datasets-y-Contenido#planes-tutorizados).
 * [Ficha simple de Alumno](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Datasets-y-Contenido#Ficha-simple-de-Alumno).
