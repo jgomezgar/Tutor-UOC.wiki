@@ -13,7 +13,7 @@ Por tanto son básicos los siguientes datos:
 * PECs
 
 ## Agradecimientos.
-Todos estos datos son proveídos por la UOC, sobre todo, organizados por medio de las herramientas de tutoria, que no dejan de ser una serie de webs con enlaces a:
+Todos estos datos son proveídos por la UOC, pero sobre todo, organizados por medio de las herramientas facilitadas al tutor, una serie de webs, que concentran listados de los alumnos con enlaces a:
 * Fichas de los alumnos.
 * Seguimiento académico de los estudiantes.
 * Seguimiento de la actividad de los estudiantes.
