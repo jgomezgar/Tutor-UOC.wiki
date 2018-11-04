@@ -17,6 +17,7 @@ Todos estos datos son proveídos por la UOC, sobre todo por las herramientas de 
 * Fichas de los alumnos.
 * Seguimiento académico de los estudiantes.
 * Seguimiento de la actividad de los estudiantes.
+
 Sin estas herramientas sería muy difícil el seguimiento de los alumnos.
 
 
