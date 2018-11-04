@@ -1,4 +1,4 @@
-El script produce una serie de conjuntos de datos relacionados con la información que necesita un tutor de la UOC de sus alumnos tutorizados, esta conjuntos de datos son:
+El script produce una serie de conjuntos de datos relacionados, incorporan la información que necesita un tutor de la UOC para el seguimiento de sus alumnos tutorizados, estos conjuntos de datos son:
 
 * Planes Tutorizados.
 * Ficha simple de Alumno.
