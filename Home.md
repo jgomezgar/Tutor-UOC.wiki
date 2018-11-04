@@ -4,11 +4,10 @@
 
 ### Índice:
 
-* **Contexto**
-* **Contenido**
-* **Agradecimientos**
-* **Inspiración**
-* **Licencia**
-* **Código**
-* **Datasets**
-
+> * **Contexto**.
+> * **Contenido**.
+> * **Agradecimientos**.
+> * **Inspiración**.
+> * **Licencia**.
+> * **Código**.
+> * **Datasets**.
