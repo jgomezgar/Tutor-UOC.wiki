@@ -78,7 +78,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > 
 > > **Periodo de Validez:** Semanal.
 > > 
-> > **Frecuencia/Momento de actualización:** Semanal, despues del fin de semana. Normalmente las fechas de entrega y publicación de Evaluaciones, se fijan entre la última hora del Fin de semana y los primeros días de semana.
+> > **Frecuencia/Momento de actualización:** Semanal, despues del fin de semana. Atendiendo a las fechas de PECs, las fechas de entrega y publicación de Evaluaciones, se suelen fijar entre la última hora del Fin de semana y los primeros días de semana.
 > > 
 > > **Campos:**
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
