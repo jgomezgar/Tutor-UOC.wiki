@@ -19,7 +19,7 @@ Por tanto son básicos los siguientes datos:
 2. Otra interesante cuestión, es cómo poder enviar mensajes personalizados a los estudiantes según sus patrones de comportamiento y otros datos de su perfil. Teniendo esta información es posible realizar segmentaciones, por notas, por retrasos, por frecuencia de conexión, por asignaturas, por país,.... Una vez segmentados, es fácil enviar un mensaje personalizado a cada grupo: Felicitando por notas, preocupándose por retrasos, ....
 
 ## Agradecimientos.
-Todos estos datos son proveídos por la UOC, pero sobre todo, organizados por medio de las herramientas facilitadas al tutor, una serie de webs, que concentran listados de alumnos con enlaces a:
+Todos estos datos son propiedad de la UOC. Están organizados por medio de las herramientas facilitadas al tutor, una serie de webs, que concentran listados de alumnos con enlaces a:
 * Ficha del estudiante.
 * Seguimiento académico del estudiante.
 * Seguimiento de la actividad del estudiante.
