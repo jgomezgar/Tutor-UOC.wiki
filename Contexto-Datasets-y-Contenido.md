@@ -19,14 +19,22 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 ## Contenido por Dataset:
 
 ###  Planes Tutorizados:
-> > Dataset: [PLANES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PLANES.csv).
-> >
+> > **Dataset:** [PLANES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PLANES.csv).
+> > 
+> > **Periodo de Validez:** Semestral, coincidiendo con el curso lectivo.
+> > 
+> > **Frecuencia/Momento de actualización:** Al inicio del semestre Lectivo.
+> > 
 > > **Campos:**
 > > * PLAN : único campo, contiene los código de los planes tutorizados.
 
 ### Ficha simple de Alumno.
-> > Dataset anonimizado: [ALUMNOS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ALUMNOS-anonimizado-.csv).
-> >
+> > **Dataset** anonimizado: [ALUMNOS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ALUMNOS-anonimizado-.csv).
+> > 
+> > **Periodo de Validez:** Semestral, coincidiendo con el curso lectivo.
+> > 
+> > **Frecuencia/Momento de actualización:** Al inicio del semestre Lectivo, debido a incorporaciones tardías, es posible que se necesiten varias actualizaciones en los primeros meses.
+> > 
 > > **Campos:**
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
 > > * Semestre: Semestre cursado.
@@ -39,7 +47,11 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 ### -
 ### Última Conexión al Campus.
 > > Dataset: [CONEXIONES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/CONEXIONES.csv).
-> >
+> > 
+> > **Periodo de Validez:** Semanal.
+> > 
+> > **Frecuencia/Momento de actualización:** Semanal, despues del fin de semana, el comportamiento habitual de nuestros estudiantes es aprovechar el fin de semana para ponerse al día con sus estudios.
+> > 
 > > **Campos:**
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
 > > * Ultima_Conex: Momento (Fecha y hora) de la última conexión al Campus Virtual.
@@ -47,7 +59,11 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 
 ### Asignaturas Cursadas en el semestre.
 > > Dataset anonimizado: [ASIGNATURAS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ASIGNATURAS-anonimizado-.csv).
-> >
+> > 
+> > **Periodo de Validez:** Semestral, coincidiendo con el curso lectivo.
+> > 
+> > **Frecuencia/Momento de actualización:** Al inicio del semestre Lectivo, debido a incorporaciones tardías, es posible que se necesiten varias actualizaciones en los primeros meses.
+> > 
 > > **Campos:**
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
 > > * User_Id: Identificador alternativo del alumno.
@@ -59,7 +75,11 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 
 ### Fechas y calificaciones de PECs.
 > > Dataset: [PECS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PECS.csv).
-> >
+> > 
+> > **Periodo de Validez:** Semanal.
+> > 
+> > **Frecuencia/Momento de actualización:** Semanal, despues del fin de semana, normalmente las fechas tope de entrega y publicación de Evaluaciones, se realiza entre la última hora del Fin de semana y primeros días de la semana.
+> > 
 > > **Campos:**
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
 > > * User_Id: Identificador alternativo del alumno.
