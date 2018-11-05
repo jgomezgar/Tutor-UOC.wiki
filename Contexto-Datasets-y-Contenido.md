@@ -19,7 +19,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 ## Contenido por Dataset:
 
 ###  Planes Tutorizados:
-> > **Dataset:** [PLANES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PLANES.csv).
+> > **Dataset:** [PLANES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/CSV/PLANES.csv).
 > > 
 > > **Periodo de Validez:** Semestral, coincidiendo con el curso lectivo.
 > > 
@@ -29,7 +29,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > * PLAN : único campo, contiene los código de los planes tutorizados.
 
 ### Ficha simple de Alumno.
-> > **Dataset** anonimizado: [ALUMNOS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ALUMNOS-anonimizado-.csv).
+> > **Dataset** anonimizado: [ALUMNOS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/CSV/ALUMNOS-anonimizado-.csv).
 > > 
 > > **Periodo de Validez:** Semestral, coincidiendo con el curso lectivo.
 > > 
@@ -46,7 +46,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > * Nuevo: Flag con valor 1 si es nueva incorporación en el semestre.
 ### -
 ### Última Conexión al Campus.
-> > Dataset: [CONEXIONES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/CONEXIONES.csv).
+> > Dataset: [CONEXIONES.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/CSV/CONEXIONES.csv).
 > > 
 > > **Periodo de Validez:** Semanal.
 > > 
@@ -58,7 +58,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > * Ultima_Accion: Momento (Fecha y hora) de la última acción/desconexión al Campus Virtual.
 
 ### Asignaturas Cursadas en el semestre.
-> > Dataset anonimizado: [ASIGNATURAS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/ASIGNATURAS-anonimizado-.csv).
+> > Dataset anonimizado: [ASIGNATURAS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/CSV/ASIGNATURAS-anonimizado-.csv).
 > > 
 > > **Periodo de Validez:** Semestral, coincidiendo con el curso lectivo.
 > > 
@@ -74,7 +74,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > * Asign_Prof: Profesorado del aula (anonimizado debido al carácter público de este dataset).
 
 ### Fechas y calificaciones de PECs.
-> > Dataset: [PECS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PECS.csv).
+> > Dataset: [PECS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/CSV/PECS.csv).
 > > 
 > > **Periodo de Validez:** Semanal.
 > > 
