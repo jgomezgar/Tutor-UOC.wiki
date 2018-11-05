@@ -33,7 +33,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > 
 > > **Periodo de Validez:** Semestral, coincidiendo con el curso lectivo.
 > > 
-> > **Frecuencia/Momento de actualización:** Al inicio del semestre Lectivo, debido a incorporaciones tardías, es posible que se necesiten varias actualizaciones en los primeros meses.
+> > **Frecuencia/Momento de actualización:** Al inicio del semestre Lectivo. Debido a incorporaciones tardías, es posible que se necesiten varias actualizaciones en los primeros meses del curso.
 > > 
 > > **Campos:**
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
@@ -50,7 +50,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > 
 > > **Periodo de Validez:** Semanal.
 > > 
-> > **Frecuencia/Momento de actualización:** Semanal, despues del fin de semana, el comportamiento habitual de nuestros estudiantes es aprovechar el fin de semana para ponerse al día con sus estudios.
+> > **Frecuencia/Momento de actualización:** Semanal, despues del fin de semana. El comportamiento habitual de nuestros estudiantes es aprovechar el fin de semana para ponerse al día con sus estudios.
 > > 
 > > **Campos:**
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
@@ -62,7 +62,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > 
 > > **Periodo de Validez:** Semestral, coincidiendo con el curso lectivo.
 > > 
-> > **Frecuencia/Momento de actualización:** Al inicio del semestre Lectivo, debido a incorporaciones tardías, es posible que se necesiten varias actualizaciones en los primeros meses.
+> > **Frecuencia/Momento de actualización:** Al inicio del semestre Lectivo. Debido a incorporaciones tardías, es posible que se necesiten varias actualizaciones en los primeros meses del curso.
 > > 
 > > **Campos:**
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
@@ -78,7 +78,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > 
 > > **Periodo de Validez:** Semanal.
 > > 
-> > **Frecuencia/Momento de actualización:** Semanal, despues del fin de semana, normalmente las fechas tope de entrega y publicación de Evaluaciones, se realiza entre la última hora del Fin de semana y primeros días de la semana.
+> > **Frecuencia/Momento de actualización:** Semanal, despues del fin de semana. Normalmente las fechas de entrega y publicación de Evaluaciones, se fijan entre la última hora del Fin de semana y los primeros días de semana.
 > > 
 > > **Campos:**
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
