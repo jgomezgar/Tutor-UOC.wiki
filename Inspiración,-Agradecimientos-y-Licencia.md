@@ -13,7 +13,8 @@ Por tanto son básicos los siguientes datos:
 * PECs
 
 ### Respondiendo directamente a las cuestiones:
-* **¿Por qué es interesante este conjunto de datos?:** Es interesante porque unifica en un único lugar toda la información necesaria para la monitorización de los estudiantes.
+* **¿Por qué es interesante este conjunto de datos?:** 
+. Es interesante porque unifica en un único lugar toda la información necesaria para la monitorización de los estudiantes.
 * **¿Qué preguntas le gustaría responder la comunidad?:** 
 1. La principal pregunta con la que responder con estos datos es _"qué alumnos están en peligro de abandono"_, además permite el contacto con estos usuarios al facilitar el correo electrónico personal de estudiante.
 2. Otra interesante cuestión, es cómo poder enviar mensajes personalizados a los estudiantes según sus patrones de comportamiento y otros datos de su perfil. Teniendo esta información es posible realizar segmentaciones, por notas, por retrasos, por frecuencia de conexión, por asignaturas, por país,.... Una vez segmentados, es fácil enviar un mensaje personalizado a cada grupo: Felicitando por notas, preocupándose por retrasos, ....
