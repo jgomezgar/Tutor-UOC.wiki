@@ -39,9 +39,9 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > * Ficha_code: Código del Alumno, identificador principal del alumno.
 > > * Semestre: Semestre cursado.
 > > * Plan_code: Código del plan cursado en el Semestre.
-> > * Alt_email: email alternativo (anonimizado debido al carácter público del dataset ejemplo).
-> > * email: email facilitado por la UOC (anonimizado debido al carácter público del dataset ejemplo).
-> > * Ap_Nom: Apellidos y Nombre (anonimizado debido al carácter público del dataset ejemplo).
+> > * Alt_email: email alternativo (anonimizado debido al carácter público de este dataset).
+> > * email: email facilitado por la UOC (anonimizado debido al carácter público de este dataset).
+> > * Ap_Nom: Apellidos y Nombre (anonimizado debido al carácter público de este dataset).
 > > * Ingreso: Semestre de Ingreso en el Plan.
 > > * Nuevo: Flag con valor 1 si es nueva incorporación en el semestre.
 ### -
@@ -71,7 +71,7 @@ Ha sido necesario usar selenium y el driver de Chrome para poder gestionar estas
 > > * Asign_Nom: Nombre de la Asignatura.
 > > * Asig_Code: Código de la Asignatura.
 > > * Aula: Número de aula de la Asignatura.
-> > * Asign_Prof: Profesorado del aula (anonimizado debido al carácter público del dataset ejemplo).
+> > * Asign_Prof: Profesorado del aula (anonimizado debido al carácter público de este dataset).
 
 ### Fechas y calificaciones de PECs.
 > > Dataset: [PECS.csv](https://github.com/jgomezgar/Tutor-UOC/blob/master/PECS.csv).
