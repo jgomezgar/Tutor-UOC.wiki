@@ -9,6 +9,6 @@ Este script desarrollado en python 3 (leer [README](https://github.com/jgomezgar
 > * **[Datasets y Contenido](https://github.com/jgomezgar/Tutor-UOC/wiki/Contexto-Datasets-y-Contenido#contenido-por-dataset)**.
 > * **[Inspiración](https://github.com/jgomezgar/Tutor-UOC/wiki/Inspiraci%C3%B3n,-Agradecimientos-y-Licencia)**.
 > * **[Agradecimientos](https://github.com/jgomezgar/Tutor-UOC/wiki/Inspiraci%C3%B3n,-Agradecimientos-y-Licencia#agradecimientos)**.
-> * **[LICENCIAS](https://github.com/jgomezgar/Tutor-UOC/wiki/Inspiraci%C3%B3n,-Agradecimientos-y-Licencia#licencias)**.
+> * **[LICENCIA](https://github.com/jgomezgar/Tutor-UOC/wiki/Inspiraci%C3%B3n,-Agradecimientos-y-Licencia#licencias)**.
 > * **[Código](https://github.com/jgomezgar/Tutor-UOC/blob/master/Tutorias.py)**.
 
