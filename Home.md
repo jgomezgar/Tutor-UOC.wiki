@@ -1,7 +1,12 @@
 ![Tutor-UOC logo](https://github.com/jgomezgar/Tutor-UOC/blob/master/Tutor%20UOC.jpg?raw=true)
 # Tutor-UOC
 ## Seguimiento de alumnos UOC tutorizados:
+
 Este script desarrollado en python 3 (leer [README](https://github.com/jgomezgar/Tutor-UOC#tutor-uoc)), recorre _las webs de herramientas de tutoría_, produciendo una serie de conjuntos de datos relacionados, que **incorporan la información que necesita un tutor de la UOC para el seguimiento de sus alumnos tutorizados**.
+
+### Miembros del equipo:
+
+Este desarrollo ha sido realizada de manera individual por José Luis Gómez García (jgomezgar@uoc.edu).
 
 ### Índice:
 
