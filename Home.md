@@ -1,4 +1,4 @@
-![Tutor-UOC logo](https://github.com/jgomezgar/Tutor-UOC/blob/master/Tutor%20UOC.jpg?raw=true)
+![Tutor-UOC logo](https://github.com/jgomezgar/Tutor-UOC/blob/master/ENTREGA/Tutor%20UOC.jpg?raw=true)
 # Tutor-UOC
 ## Seguimiento de alumnos UOC tutorizados:
 
