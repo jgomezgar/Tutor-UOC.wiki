@@ -15,6 +15,6 @@ Este desarrollo ha sido realizado de manera individual por **José Luis Gómez G
 > * **[Agradecimientos](https://github.com/jgomezgar/Tutor-UOC/wiki/Inspiraci%C3%B3n,-Agradecimientos-y-Licencia#agradecimientos)**.
 > * **[Inspiración](https://github.com/jgomezgar/Tutor-UOC/wiki/Inspiraci%C3%B3n,-Agradecimientos-y-Licencia)**.
 > * **[LICENCIA](https://github.com/jgomezgar/Tutor-UOC/wiki/Inspiraci%C3%B3n,-Agradecimientos-y-Licencia#licencias)**.
-> * **[Código](https://github.com/jgomezgar/Tutor-UOC/blob/master/Tutorias.py)**.
+> * **[Código](https://github.com/jgomezgar/Tutor-UOC/blob/master/CODIGO/Tutorias.py)**.
 > * **[Datasets](https://github.com/jgomezgar/Tutor-UOC/tree/master/CSV)**.
 
