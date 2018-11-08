@@ -37,7 +37,7 @@ Por otra parte, hace ya algunos años, cree un sistema de web scraping, sobre es
 ## LICENCIAS:
 
 * El **Software** (código) está protegido por _"MIT License"_, que básicamente permite cualquier uso sin restricciones: 
-  [Software LICENSE](https://github.com/jgomezgar/Tutor-UOC/blob/master/LICENSE)
+  [Software LICENSE](https://github.com/jgomezgar/Tutor-UOC/blob/master/CODIGO/LICENSE)
   - Aunque existe una limitación impuesta por el propio portal web, que ya requiere usuario, contraseña y permisos de Tutor en el campus de la UOC, la motivación principal de este tipo de Licenciamiento es que cualquier persona (tutor UOC) pueda utilizar, mejorar y compartir libremente este código.
 * Los **datasets** están protegidos por "_CC0 1.0 Universal_", que no limita el uso de estos datos:  [Dataset LICENSE](https://github.com/jgomezgar/Tutor-UOC/blob/master/CSV/LICENSE_DataSets)
   - El motivo de este tipo de licenciamiento "Universal", es debido a que por un lado, la anonimización de datos sensibles y la falta de resultados PEC, debido al momento inicial del curso, ofrecen pocas posibilidades frente a la generación de los datos personalizados para cada tutor.
