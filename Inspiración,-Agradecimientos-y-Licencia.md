@@ -29,7 +29,8 @@ Todos estos datos son propiedad de la UOC. Están organizados por medio de las h
 Sin estas herramientas sería imposible el correcto seguimiento del alumno.
 
 ### Análisis Anteriores:
-No tengo constancia de que exista un análisis anterior por parte de la UOC, ni siquiera de terceros, u otros tutores, siquiera, a título personal. De hecho participé activamente en una comisión, para mejorar el acceso a la información de UOC, enfocada a las necesidades de los tutores.
+He participado activamente en un grupo para _"La mejora de herramientas y espacios de tutoría"_, no tengo constancia de la existencia de análisis previos ni por parte de la UOC, ni de terceros, ni de otros tutores, siquiera, a título personal, de ningún sistema ,web scraping, para mejorar el acceso a la información de UOC, enfocada a las necesidades de los tutores.
+
 Por otra parte, hace ya algunos años, cree un sistema de web scraping, sobre estos mismos datos, desarrollado en VBA, mediante macros en excel. Al poco tiempo el sistema quedó inservible, debido a los cambios en la seguridad y sobretodo a la inclusión de HTML generado en tiempo de ejecución por código Java Script (JS-Rendered).
 
 
