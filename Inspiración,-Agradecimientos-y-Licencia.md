@@ -33,5 +33,15 @@ No tengo constancia de que exista un análisis anterior por parte de la UOC, ni 
 Por otra parte, hace ya algunos años, cree un sistema de web scraping, sobre estos mismos datos, desarrollado en VBA, mediante macros en excel. Al poco tiempo el sistema quedó inservible, debido a los cambios en la seguridad y sobretodo a la inclusión de HTML generado en tiempo de ejecución por código Java Script (JS-Rendered).
 
 
+## LICENCIAS:
+
+* El Sotfware (código) esta protegido por MIT License, que basicamente permite culaquier uso sin restricciones:
+  [Software LICENSE]https://github.com/jgomezgar/Tutor-UOC/blob/master/LICENSE
+  - Aunque existe una limitación impuesta por el propio portal web, que requiere usuario, contraseña y permisos de Tutor en el campus de la UOC, la motivación principal de este tipo de Licenciamiento es que cualquier persona pueda utilizar, mejorar y compartir libremente este código.
+* Por su parte, los dataset generados están protegidos por "CC0 1.0 Universal", que tampoco limita el uso de estos datos:
+  [Dataset LICENSE]https://github.com/jgomezgar/Tutor-UOC/blob/master/CSV/LICENSE_DataSets
+   El motivo de este tipo de licenciamiento, es el escaso valor que pueden reflejar los datos compartidos, debido por un lado a la anonimización de datos sensibles y a la falta de datos de resultado PEC, debido al momento inicial del curso. Por otra parte, considero que el verdadero valor está en la generación de los datos personalizados para cada tutor.
+
+
 
 
