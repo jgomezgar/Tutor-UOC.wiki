@@ -6,7 +6,7 @@ Este script desarrollado en python 3 (leer [README](https://github.com/jgomezgar
 
 ### Miembros del equipo:
 
-Este desarrollo ha sido realizada de manera individual por José Luis Gómez García (jgomezgar@uoc.edu).
+Este desarrollo ha sido realizado de manera individual por José Luis Gómez García (jgomezgar@uoc.edu).
 
 ### Índice:
 
